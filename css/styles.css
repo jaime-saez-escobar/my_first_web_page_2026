@@ -143,3 +143,51 @@ nav a.active {
 .about-section ul li {
     margin-bottom: 5px;
 }
+
+/* Cookies panel (demo only, nothing is stored)
+   Sources: https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/position
+            https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/backdrop-filter */
+
+.cookie-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.6);
+    backdrop-filter: blur(5px);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    z-index: 1000;
+}
+
+.cookie-panel {
+    background-color: white;
+    color: #333;
+    max-width: 400px;
+    padding: 30px;
+    border-radius: 8px;
+    text-align: center;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+}
+
+.cookie-panel h2 {
+    margin-top: 0;
+    color: #003366;
+}
+
+.cookie-button {
+    background-color: #003366;
+    color: white;
+    border: none;
+    padding: 10px 30px;
+    border-radius: 5px;
+    font-size: 1rem;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.cookie-button:hover {
+    background-color: red;
+}
